@@ -1,0 +1,6 @@
+interface:
+  display_name: "月鹿 3D 配图"
+  short_description: "为中文文章生成亮米白、3D 月鹿 IP 在场景里干活的正文配图"
+  default_prompt: "Use $yuelu-illust 为这篇中文文章设计并生成几张月鹿 3D 正文配图。"
+policy:
+  allow_implicit_invocation: true
